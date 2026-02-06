@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transform Your Business - CompanyLogo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-white m-0 p-0 box-border font-sans">
+    <!-- Navbar -->
+    <nav class="fixed w-full top-0 z-50 bg-white shadow-md">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <!-- Logo -->
+          <div class="flex-shrink-0">
+            <a
+              href="#"
+              class="text-xl font-semibold text-indigo-500 transition-colors"
+            >
+              CompanyLogo
+            </a>
+          </div>
+
+          <!-- Desktop Navigation -->
+          <div class="hidden md:flex items-center space-x-8">
+            <a
+              href="#features"
+              class="text-gray-600 text-sm hover:opacity-80 transition-opacity"
+              >Features</a
+            >
+            <a
+              href="#testimonials"
+              class="text-gray-600 text-sm hover:opacity-80 transition-opacity"
+              >Testimonials</a
+            >
+            <a
+              href="#pricing"
+              class="text-gray-600 text-sm hover:opacity-80 transition-opacity"
+              >Pricing</a
+            >
+            <a
+              href="#contact"
+              class="text-gray-600 text-sm hover:opacity-80 transition-opacity"
+              >Contact</a
+            >
+          </div>
+
+          <!-- Mobile menu button -->
+          <div class="md:hidden">
+            <button
+              id="mobile-menu-btn"
+              class="w-6 h-5 relative cursor-pointer flex flex-col justify-between focus:outline-none group"
+            >
+              <span
+                class="block w-full h-0.5 bg-gray-600 transition-all duration-300 ease-in-out rounded-sm group-[.active]:translate-y-2 group-[.active]:rotate-45"
+              ></span>
+              <span
+                class="block w-full h-0.5 bg-gray-600 transition-all duration-300 ease-in-out rounded-sm group-[.active]:opacity-0"
+              ></span>
+              <span
+                class="block w-full h-0.5 bg-gray-600 transition-all duration-300 ease-in-out rounded-sm group-[.active]:-translate-y-2 group-[.active]:-rotate-45"
+              ></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div
+          id="mobile-menu"
+          class="md:hidden max-h-0 overflow-hidden transition-all duration-300 ease-in-out"
+        >
+          <div
+            class="px-2 pt-2 pb-4 space-y-1 bg-white rounded-lg mt-2 shadow-lg"
+          >
+            <a
+              href="#features"
+              class="block px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-md transition-colors"
+              >Features</a
+            >
+            <a
+              href="#testimonials"
+              class="block px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-md transition-colors"
+              >Testimonials</a
+            >
+            <a
+              href="#pricing"
+              class="block px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-md transition-colors"
+              >Pricing</a
+            >
+            <a
+              href="#contact"
+              class="block px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-md transition-colors"
+              >Contact</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      class="bg-gradient-to-br from-indigo-500 to-purple-500 min-h-[500px] pt-32 pb-24 md:pt-40 md:pb-32"
+    >
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+        <h1 class="text-4xl md:text-6xl font-bold text-white mb-6">
+          Transform Your Business
+        </h1>
+        <p class="text-lg md:text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+          Elevate your online presence with our cutting-edge solutions
+        </p>
+        <a
+          href="#contact"
+          class="inline-block px-8 py-3 text-white font-medium rounded-full bg-indigo-500 hover:bg-indigo-600 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_10px_20px_rgba(99,102,241,0.3)]"
+        >
+          Get Started
+        </a>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <h2
+          class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-16"
+        >
+          Why Choose Us
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Feature 1 -->
+          <div
+            class="bg-gray-50 rounded-xl p-8 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(0,0,0,0.15)]"
+          >
+            <div class="text-5xl mb-4">⚡</div>
+            <h3 class="text-xl font-bold mb-3 text-gray-900">Lightning Fast</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Experience blazing fast performance with our optimized solutions.
+            </p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div
+            class="bg-gray-50 rounded-xl p-8 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(0,0,0,0.15)]"
+          >
+            <div class="text-5xl mb-4">🛡️</div>
+            <h3 class="text-xl font-bold mb-3 text-gray-900">Secure</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Your data is protected with enterprise-grade security.
+            </p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div
+            class="bg-gray-50 rounded-xl p-8 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(0,0,0,0.15)]"
+          >
+            <div class="text-5xl mb-4">💎</div>
+            <h3 class="text-xl font-bold mb-3 text-gray-900">
+              Premium Quality
+            </h3>
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Unmatched quality that sets us apart from the competition.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <h2
+          class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-16"
+        >
+          What Our Clients Say
+        </h2>
+
+        <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+          <!-- Testimonial 1 -->
+          <div class="bg-white rounded-xl p-8 shadow-sm">
+            <p class="text-gray-600 text-sm mb-6 leading-relaxed">
+              "The best decision we made for our business. The results have been
+              incredible."
+            </p>
+            <div class="flex items-center">
+              <img
+                src="https://plus.unsplash.com/premium_photo-1689977968861-9c91dbb16049?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cHJvZmlsZSUyMHBpY3R1cmV8ZW58MHx8MHx8fDA%3D"
+                alt="John Smith"
+                class="w-12 h-12 rounded-full mr-4"
+              />
+              <div>
+                <p class="font-semibold text-gray-900 text-sm">John Smith</p>
+                <p class="text-gray-500 text-xs">CEO, TechCorp</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="bg-white rounded-xl p-8 shadow-sm">
+            <p class="text-gray-600 text-sm mb-6 leading-relaxed">
+              "Outstanding service and support. They truly understand our
+              needs."
+            </p>
+            <div class="flex items-center">
+              <img
+                src="https://images.unsplash.com/photo-1619895862022-09114b41f16f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cHJvZmlsZSUyMHBpY3R1cmV8ZW58MHx8MHx8fDA%3D"
+                alt="Sarah Johnson"
+                class="w-12 h-12 rounded-full mr-4"
+              />
+              <div>
+                <p class="font-semibold text-gray-900 text-sm">Sarah Johnson</p>
+                <p class="text-gray-500 text-xs">Founder, Design Studio</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <h2
+          class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-16"
+        >
+          Simple, Transparent Pricing
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          <!-- Starter Plan -->
+          <div
+            class="bg-white border-2 border-gray-200 rounded-xl p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(0,0,0,0.15)]"
+          >
+            <h3 class="text-xl font-bold mb-2 text-gray-900">Starter</h3>
+            <div class="mb-6">
+              <span class="text-4xl font-bold text-gray-900">$29</span>
+              <span class="text-gray-500 text-sm">/mo</span>
+            </div>
+            <ul class="space-y-3 mb-8 text-sm">
+              <li class="flex items-start">
+                <span class="text-indigo-500 mr-2">✓</span>
+                <span class="text-gray-600">Basic Features</span>
+              </li>
+              <li class="flex items-start">
+                <span class="text-indigo-500 mr-2">✓</span>
+                <span class="text-gray-600">5 Projects</span>
+              </li>
+              <li class="flex items-start">
+                <span class="text-indigo-500 mr-2">✓</span>
+                <span class="text-gray-600">Basic Support</span>
+              </li>
+            </ul>
+            <button
+              class="w-full py-3 text-white font-medium rounded-lg text-sm bg-indigo-500 hover:bg-indigo-600 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_10px_20px_rgba(99,102,241,0.3)]"
+            >
+              Get Started
+            </button>
+          </div>
+
+          <!-- Professional Plan -->
+          <div
+            class="bg-white border-2 border-indigo-500 rounded-xl p-8 relative scale-[1.02] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(0,0,0,0.15)]"
+          >
+            <h3 class="text-xl font-bold mb-2 text-gray-900">Professional</h3>
+            <div class="mb-6">
+              <span class="text-4xl font-bold text-gray-900">$99</span>
+              <span class="text-gray-500 text-sm">/mo</span>
+            </div>
+            <ul class="space-y-3 mb-8 text-sm">
+              <li class="flex items-start">
+                <span class="text-indigo-500 mr-2">✓</span>
+                <span class="text-gray-600">Advanced Features</span>
+              </li>
+              <li class="flex items-start">
+                <span class="text-indigo-500 mr-2">✓</span>
+                <span class="text-gray-600">Unlimited Projects</span>
+              </li>
+              <li class="flex items-start">
+                <span class="text-indigo-500 mr-2">✓</span>
+                <span class="text-gray-600">Priority Support</span>
+              </li>
+            </ul>
+            <button
+              class="w-full py-3 text-white font-medium rounded-lg text-sm bg-indigo-500 hover:bg-indigo-600 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_10px_20px_rgba(99,102,241,0.3)]"
+            >
+              Get Started
+            </button>
+          </div>
+
+          <!-- Enterprise Plan -->
+          <div
+            class="bg-white border-2 border-gray-200 rounded-xl p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(0,0,0,0.15)]"
+          >
+            <h3 class="text-xl font-bold mb-2 text-gray-900">Enterprise</h3>
+            <div class="mb-6">
+              <span class="text-4xl font-bold text-gray-900">$299</span>
+              <span class="text-gray-500 text-sm">/mo</span>
+            </div>
+            <ul class="space-y-3 mb-8 text-sm">
+              <li class="flex items-start">
+                <span class="text-indigo-500 mr-2">✓</span>
+                <span class="text-gray-600">Custom Features</span>
+              </li>
+              <li class="flex items-start">
+                <span class="text-indigo-500 mr-2">✓</span>
+                <span class="text-gray-600">Dedicated Support</span>
+              </li>
+              <li class="flex items-start">
+                <span class="text-indigo-500 mr-2">✓</span>
+                <span class="text-gray-600">SLA Agreement</span>
+              </li>
+            </ul>
+            <button
+              class="w-full py-3 text-white font-medium rounded-lg text-sm bg-indigo-500 hover:bg-indigo-600 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_10px_20px_rgba(99,102,241,0.3)]"
+            >
+              Contact Sales
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+      <div class="max-w-2xl mx-auto px-6 lg:px-8">
+        <h2
+          class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-12"
+        >
+          Get in Touch
+        </h2>
+
+        <form class="space-y-6">
+          <div>
+            <label
+              for="name"
+              class="block text-sm font-medium text-gray-700 mb-2"
+              >Name</label
+            >
+            <input
+              type="text"
+              id="name"
+              name="name"
+              class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent outline-none transition-all"
+              placeholder=""
+            />
+          </div>
+
+          <div>
+            <label
+              for="email"
+              class="block text-sm font-medium text-gray-700 mb-2"
+              >Email</label
+            >
+            <input
+              type="email"
+              id="email"
+              name="email"
+              class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent outline-none transition-all"
+              placeholder=""
+            />
+          </div>
+
+          <div>
+            <label
+              for="message"
+              class="block text-sm font-medium text-gray-700 mb-2"
+              >Message</label
+            >
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent outline-none transition-all resize-none"
+              placeholder=""
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full py-3 text-white font-medium rounded-lg bg-indigo-500 hover:bg-indigo-600 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_10px_20px_rgba(99,102,241,0.3)]"
+          >
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="grid md:grid-cols-4 gap-12 mb-12">
+          <!-- Company Info -->
+          <div>
+            <h3 class="text-lg font-semibold mb-4">CompanyLogo</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">
+              Transform your business with our cutting-edge solutions.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h4 class="font-semibold mb-4 text-sm">Quick Links</h4>
+            <ul class="space-y-2 text-sm">
+              <li>
+                <a
+                  href="#features"
+                  class="text-gray-400 hover:text-white transition-colors"
+                  >Features</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#testimonials"
+                  class="text-gray-400 hover:text-white transition-colors"
+                  >Testimonials</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#pricing"
+                  class="text-gray-400 hover:text-white transition-colors"
+                  >Pricing</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#contact"
+                  class="text-gray-400 hover:text-white transition-colors"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Legal -->
+          <div>
+            <h4 class="font-semibold mb-4 text-sm">Legal</h4>
+            <ul class="space-y-2 text-sm">
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-white transition-colors"
+                  >Privacy Policy</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-white transition-colors"
+                  >Terms of Service</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Connect -->
+          <div>
+            <h4 class="font-semibold mb-4 text-sm">Connect</h4>
+            <ul class="space-y-2 text-sm">
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-white transition-colors"
+                  >Twitter</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-white transition-colors"
+                  >LinkedIn</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-white transition-colors"
+                  >Facebook</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border-t border-gray-800 pt-8 text-center">
+          <p class="text-gray-400 text-sm">
+            © 2024 CompanyLogo. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+      // Mobile menu toggle
+      const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      mobileMenuBtn.addEventListener("click", () => {
+        if (mobileMenu.style.maxHeight === "300px") {
+          mobileMenu.style.maxHeight = "0";
+          mobileMenuBtn.classList.remove("active");
+        } else {
+          mobileMenu.style.maxHeight = "300px";
+          mobileMenuBtn.classList.add("active");
+        }
+      });
+
+      // Close mobile menu when clicking on a link
+      const mobileLinks = mobileMenu.querySelectorAll("a");
+      mobileLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileMenu.style.maxHeight = "0";
+          mobileMenuBtn.classList.remove("active");
+        });
+      });
+
+      // Smooth scroll for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            const offsetTop = target.offsetTop - 80;
+            window.scrollTo({
+              top: offsetTop,
+              behavior: "smooth",
+            });
+          }
+        });
+      });
+
+      // Form submission
+      const contactForm = document.querySelector("#contact form");
+      contactForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        alert("Thank you for your message! We will get back to you soon.");
+        contactForm.reset();
+      });
+    </script>
+  </body>
+</html>

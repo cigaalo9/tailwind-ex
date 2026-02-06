@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Tailwind Grid Layout</title>
+</head>
+<body class="bg-gray-100 p-6">
+
+  <div class="max-w-6xl mx-auto grid grid-cols-3 gap-6">
+
+    <!-- First Row: Spans 3 Columns -->
+    <div class="col-span-3 bg-blue-600 text-white p-6 rounded-lg">
+      <h2 class="text-lg font-semibold">Featured Content</h2>
+      <p>This spans across all three columns</p>
+    </div>
+
+    <!-- Second Row: Two Equal Items -->
+    <div class="col-span-2 bg-green-500 text-white p-6 rounded-lg">
+      <h2 class="text-lg font-semibold">Left Section</h2>
+      <p>Takes up 2 columns</p>
+    </div>
+
+    <div class="col-span-1 bg-green-500 text-white p-6 rounded-lg">
+      <h2 class="text-lg font-semibold">Right Section</h2>
+      <p>Takes 1 column</p>
+    </div>
+
+    <!-- Third Row: Three Equal Items -->
+    <div class="bg-purple-500 text-white p-6 rounded-lg">
+      <h2 class="text-lg font-semibold">Column 1</h2>
+      <p>Equal width</p>
+    </div>
+
+    <div class="bg-purple-500 text-white p-6 rounded-lg">
+      <h2 class="text-lg font-semibold">Column 2</h2>
+      <p>Equal width</p>
+    </div>
+
+    <div class="bg-purple-500 text-white p-6 rounded-lg">
+      <h2 class="text-lg font-semibold">Column 3</h2>
+      <p>Equal width</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
